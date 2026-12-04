@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stillroom Therapy</title>
+  <meta name="description"
+    content="Private psychotherapy for adults. Support for anxiety, stress and burnout, relationships and life transitions, with a free 15-minute consultation to start.">
+  <meta name="theme-color" content="#faf8f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stillroom Therapy: private psychotherapy for adults">
+  <meta property="og:description" content="Make room for what’s hard. Book a free 15-minute consultation.">
+  <script
+    type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stillroom Therapy","description":"Private psychotherapy for adults.","email":"shaurya432211@gmail.com","serviceType":"Psychotherapy"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:ital,wght@0,400;1,400&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf8f2;
+      --surface: #fffdf8;
+      --sage: #e6ebe0;
+      --sage2: #dae5d8;
+      --line: #aeb9ac;
+      --line2: #d7ddd1;
+      --ink: #253c32;
+      --body: #4d5e53;
+      --clay: #8c513f;
+      --blush: #f2e5dc;
+      --foot: #253c32;
+      --footink: #fffdf8;
+      --footsub: #dae5d8;
+      --btn: #253c32;
+      --btnink: #fffdf8;
+      color-scheme: light;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
+
+    html {
+      scroll-padding-top: env(safe-area-inset-top, 0px)
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--body);
+      font: 400 16px/24px Inter, system-ui, sans-serif
+    }
+
+    h1,
+    h2,
+    h3,
+    .serif {
+      font-family: Lora, Georgia, serif;
+      font-weight: 400;
+      color: var(--ink);
+      margin: 0
+    }
+
+    p {
+      margin: 0
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      cursor: pointer
+    }
+
+    .wrap {
+      padding: 0 96px
+    }
+
+    .lead {
+      font-size: 18px;
+      line-height: 28px
+    }
+
+    .eyebrow {
+      font-weight: 600;
+      color: var(--clay)
+    }
+
+    h1 {
+      font-size: 72px;
+      line-height: 80px
+    }
+
+    h1 em {
+      display: block;
+      font-size: 60px;
+      line-height: 72px
+    }
+
+    h2 {
+      font-size: 52px;
+      line-height: 60px
+    }
+
+    h3 {
+      font-size: 30px;
+      line-height: 40px
+    }
+
+    nav {
+      background: var(--surface);
+      padding: 16px 96px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 5
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font: 400 26px/30px Lora, serif;
+      color: var(--ink)
+    }
+
+    .logo small {
+      font: 600 10px/14px Inter, sans-serif;
+      letter-spacing: 1.7px;
+      color: var(--clay)
+    }
+
+    .links {
+      display: flex;
+      gap: 32px;
+      font-weight: 600;
+      color: var(--ink)
+    }
+
+    .links a {
+      border-bottom: 1px solid transparent
+    }
+
+    .links a.on {
+      border-color: var(--clay)
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      background: var(--btn);
+      color: var(--btnink);
+      font: 600 16px/24px Inter, sans-serif;
+      border: 1px solid var(--btn);
+      cursor: pointer
+    }
+
+    .btn.ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--ink)
+    }
+
+    .btn:focus-visible,
+    .links a:focus-visible,
+    .acc button:focus-visible {
+      outline: 2px solid var(--clay);
+      outline-offset: 3px
+    }
+
+    .sec {
+      padding: 88px 96px
+    }
+
+    .sage {
+      background: var(--sage)
+    }
+
+    .blush {
+      background: var(--blush)
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: 408px 1fr;
+      gap: 112px
+    }
+
+    .split .intro {
+      display: flex;
+      flex-direction: column;
+      gap: 16px
+    }
+
+    .rows>div {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .rows>div:last-child {
+      border-bottom: 1px solid var(--line)
+    }
+
+    .rows h3 {
+      flex: 0 0 240px
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 600px 1fr;
+      gap: 80px;
+      align-items: center;
+      padding: 80px 96px 88px
+    }
+
+    .hero .txt {
+      display: flex;
+      flex-direction: column;
+      gap: 24px
+    }
+
+    .cta {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .portrait {
+      position: relative;
+      max-width: 528px;
+      height: 520px;
+      padding: 0 32px 16px;
+      margin-left: auto;
+      width: 100%
+    }
+
+    .portrait:before {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 60px;
+      right: 0;
+      bottom: -30px;
+      background: var(--blush);
+      border-radius: 50%;
+      transform: rotate(8deg)
+    }
+
+    .ph {
+      position: relative;
+      height: 100%;
+      background: var(--sage);
+      border-radius: 144px 16px 72px 16px;
+      box-shadow: 0 8px 24px rgba(37, 60, 50, .09);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      padding: 16px
+    }
+
+    .ph .serif {
+      font-size: 28px;
+      line-height: 36px
+    }
+
+    .ph.flat {
+      border-radius: 16px;
+      height: 248px
+    }
+
+    .steps>div {
+      display: flex;
+      gap: 16px
+    }
+
+    .mk {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 24px;
+      flex: none
+    }
+
+    .mk b {
+      width: 24px;
+      height: 24px;
+      border-radius: 12px;
+      background: var(--sage2);
+      color: var(--ink);
+      font: 600 12px/24px Inter;
+      text-align: center
+    }
+
+    .mk b.a {
+      background: var(--clay);
+      color: #fffdf8
+    }
+
+    .mk i {
+      flex: 1;
+      width: 1px;
+      background: var(--line)
+    }
+
+    .steps .d {
+      padding-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px
+    }
+
+    .steps>div:last-child .d {
+      padding-bottom: 0
+    }
+
+    .testi {
+      display: flex;
+      gap: 48px;
+      align-items: center;
+      padding: 56px 96px
+    }
+
+    .testi p.serif {
+      font-style: italic;
+      font-size: 32px;
+      line-height: 40px
+    }
+
+    .close {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      padding: 72px 96px
+    }
+
+    .cols {
+      display: grid;
+      gap: 0 56px
+    }
+
+    .cols.c2 {
+      grid-template-columns: 1fr 1fr
+    }
+
+    .cols.c3 {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px
+    }
+
+    .cols>div {
+      border-top: 1px solid var(--line);
+      padding-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-bottom: 12px
+    }
+
+    .cols h3 {
+      font-size: 28px;
+      line-height: 40px
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 32px
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line2);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      box-shadow: 0 8px 12px rgba(37, 60, 50, .08)
+    }
+
+    .card hr {
+      border: 0;
+      border-top: 1px solid var(--line2);
+      width: 100%;
+      margin: 0
+    }
+
+    .card .price {
+      font: 400 32px/40px Lora, serif;
+      color: var(--ink)
+    }
+
+    .acc {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 80px
+    }
+
+    .acc button {
+      all: unset;
+      box-sizing: border-box;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      cursor: pointer;
+      padding: 17px 0;
+      font: 400 28px/36px Lora, serif;
+      color: var(--ink)
+    }
+
+    .acc>div>div {
+      border-top: 1px solid var(--line)
+    }
+
+    .acc .a {
+      padding: 0 0 24px;
+      display: none
+    }
+
+    .acc .open .a {
+      display: block
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: 792px 1fr;
+      gap: 48px;
+      align-items: start
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line2);
+      border-radius: 16px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px
+    }
+
+    .fields {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px
+    }
+
+    label {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-weight: 600;
+      color: var(--ink)
+    }
+
+    input {
+      font: 400 16px/24px Inter, sans-serif;
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--ink)
+    }
+
+    input:focus-visible {
+      outline: 2px solid var(--clay);
+      outline-offset: 2px
+    }
+
+    .ok {
+      color: var(--clay);
+      font-weight: 600
+    }
+
+    footer {
+      background: var(--foot);
+      color: var(--footsub);
+      padding: 56px 96px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px
+    }
+
+    footer .top {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 64px
+    }
+
+    footer b {
+      color: var(--footink);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px
+    }
+
+    footer .logo {
+      color: var(--footink);
+      margin-bottom: 8px
+    }
+
+    footer hr {
+      border: 0;
+      border-top: 1px solid #62756a;
+      width: 100%;
+      margin: 0
+    }
+
+    footer .bot {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    footer a:hover {
+      text-decoration: underline
+    }
+
+    .page {
+      display: none
+    }
+
+    .page.on {
+      display: block
+    }
+
+    @media (max-width:1100px) {
+
+      .wrap,
+      .sec,
+      .hero,
+      nav,
+      footer,
+      .testi,
+      .close {
+        padding-left: 48px;
+        padding-right: 48px
+      }
+
+      .split,
+      .acc,
+      .contact,
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 40px
+      }
+
+      .portrait {
+        margin: 0
+      }
+    }
+
+    @media (max-width:720px) {
+      body {
+        font-size: 16px
+      }
+
+      .wrap,
+      .sec,
+      .hero,
+      nav,
+      footer,
+      .testi,
+      .close {
+        padding-left: 24px;
+        padding-right: 24px
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-top: 12px;
+        padding-bottom: 12px
+      }
+
+      nav>.btn {
+        display: none
+      }
+
+      .links {
+        gap: 20px;
+        width: 100%
+      }
+
+      .hero {
+        padding-top: 56px;
+        padding-bottom: 56px
+      }
+
+      .sec {
+        padding-top: 56px;
+        padding-bottom: 56px
+      }
+
+      h1 {
+        font-size: 44px;
+        line-height: 50px
+      }
+
+      h1 em {
+        font-size: 44px;
+        line-height: 50px
+      }
+
+      h2 {
+        font-size: 36px;
+        line-height: 44px
+      }
+
+      h3 {
+        font-size: 24px;
+        line-height: 32px
+      }
+
+      .rows>div {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px
+      }
+
+      .rows h3 {
+        flex: none
+      }
+
+      .cta .btn,
+      .close .btn,
+      .card .btn {
+        width: 100%
+      }
+
+      .portrait {
+        height: 320px
+      }
+
+      .ph {
+        border-radius: 96px 16px 48px 16px
+      }
+
+      .ph.flat {
+        height: 160px
+      }
+
+      .cols.c2,
+      .cols.c3,
+      .cards,
+      .fields {
+        grid-template-columns: 1fr
+      }
+
+      .testi {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px
+      }
+
+      .testi p.serif {
+        font-size: 24px;
+        line-height: 34px
+      }
+
+      .panel {
+        padding: 24px
+      }
+
+      footer .top {
+        grid-template-columns: 1fr;
+        gap: 24px
+      }
+
+      .acc button {
+        font-size: 22px;
+        line-height: 30px
+      }
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility
+    }
+
+    h1,
+    h2,
+    h3 {
+      text-wrap: balance
+    }
+
+    p {
+      text-wrap: pretty
+    }
+
+    ::selection {
+      background: var(--clay);
+      color: #fffdf8
+    }
+
+    nav {
+      transition: box-shadow .3s, background .3s
+    }
+
+    nav.sc {
+      box-shadow: 0 1px 0 var(--line2), 0 8px 24px rgba(37, 60, 50, .07)
+    }
+
+    .links a {
+      position: relative;
+      padding: 2px 0;
+      transition: color .2s
+    }
+
+    .links a:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1px;
+      background: var(--clay);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .3s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .links a:hover:after,
+    .links a.on:after {
+      transform: scaleX(1)
+    }
+
+    .logo svg {
+      transition: transform .4s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .logo:hover svg {
+      transform: translateY(-2px) scale(1.06)
+    }
+
+    .btn {
+      transition: transform .2s cubic-bezier(.2, .7, .2, 1), box-shadow .2s, background .2s, color .2s;
+      will-change: transform
+    }
+
+    .btn span {
+      display: inline-block;
+      transition: transform .2s
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(37, 60, 50, .18)
+    }
+
+    .btn:hover span {
+      transform: translateX(3px)
+    }
+
+    .btn:active {
+      transform: translateY(0) scale(.98);
+      box-shadow: none
+    }
+
+    .btn.ghost:hover {
+      background: var(--ink);
+      color: var(--surface)
+    }
+
+    .card {
+      transition: transform .3s cubic-bezier(.2, .7, .2, 1), box-shadow .3s, border-color .3s
+    }
+
+    @media (hover:hover) {
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: var(--line);
+        box-shadow: 0 18px 32px rgba(37, 60, 50, .13)
+      }
+
+      .rows>div {
+        transition: padding .3s cubic-bezier(.2, .7, .2, 1)
+      }
+
+      .rows>div:hover {
+        padding-left: 12px
+      }
+
+      .rows>div:hover h3 {
+        color: var(--clay)
+      }
+
+      .rows h3 {
+        transition: color .25s
+      }
+
+      .cols>div {
+        transition: border-color .25s
+      }
+
+      .cols>div:hover {
+        border-color: var(--clay)
+      }
+
+      .mk b {
+        transition: transform .25s, background .25s
+      }
+
+      .steps>div:hover .mk b {
+        transform: scale(1.18);
+        background: var(--clay);
+        color: #fffdf8
+      }
+
+      footer a {
+        transition: color .2s
+      }
+
+      footer a:hover {
+        color: #fff
+      }
+    }
+
+    .acc button span {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex: none;
+      font: 600 20px/1 Inter, sans-serif;
+      color: var(--clay);
+      transition: background .25s, transform .35s
+    }
+
+    .acc button:hover span {
+      background: var(--sage)
+    }
+
+    .acc .open button span {
+      transform: rotate(180deg)
+    }
+
+    input {
+      transition: border-color .2s, box-shadow .2s, background .2s
+    }
+
+    input:hover {
+      border-color: var(--ink)
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--clay);
+      box-shadow: 0 0 0 4px rgba(140, 81, 63, .16);
+      background: var(--surface)
+    }
+
+    input.bad {
+      border-color: #b3402f;
+      box-shadow: 0 0 0 4px rgba(179, 64, 47, .12)
+    }
+
+    #bar {
+      position: fixed;
+      left: 0;
+      top: env(safe-area-inset-top, 0px);
+      height: 3px;
+      width: 100%;
+      background: var(--clay);
+      transform: scaleX(0);
+      transform-origin: left;
+      z-index: 20;
+      pointer-events: none
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      html {
+        scroll-behavior: smooth
+      }
+
+      @keyframes up {
+        from {
+          opacity: 0;
+          transform: translateY(18px)
+        }
+
+        to {
+          opacity: 1;
+          transform: none
+        }
+      }
+
+      @keyframes fade {
+        from {
+          opacity: 0
+        }
+
+        to {
+          opacity: 1
+        }
+      }
+
+      @keyframes drift {
+
+        0%,
+        100% {
+          transform: rotate(8deg) translateY(0)
+        }
+
+        50% {
+          transform: rotate(11deg) translateY(-10px)
+        }
+      }
+
+      @keyframes sway {
+
+        0%,
+        100% {
+          transform: rotate(-2deg)
+        }
+
+        50% {
+          transform: rotate(3deg)
+        }
+      }
+
+      @keyframes pop {
+        0% {
+          transform: scale(.96);
+          opacity: 0
+        }
+
+        100% {
+          transform: none;
+          opacity: 1
+        }
+      }
+
+      @keyframes shake {
+
+        20%,
+        60% {
+          transform: translateX(-5px)
+        }
+
+        40%,
+        80% {
+          transform: translateX(5px)
+        }
+      }
+
+      .page.on {
+        animation: fade .45s ease both
+      }
+
+      .page.on .hero .txt>* {
+        animation: up .7s cubic-bezier(.2, .7, .2, 1) both
+      }
+
+      .page.on .hero .txt>*:nth-child(2) {
+        animation-delay: .08s
+      }
+
+      .page.on .hero .txt>*:nth-child(3) {
+        animation-delay: .16s
+      }
+
+      .page.on .hero .txt>*:nth-child(4) {
+        animation-delay: .24s
+      }
+
+      .page.on .hero .portrait,
+      .page.on .hero>.ph {
+        animation: pop .9s .15s cubic-bezier(.2, .7, .2, 1) both
+      }
+
+      .portrait:before {
+        animation: drift 10s ease-in-out infinite
+      }
+
+      .testi svg {
+        transform-origin: 30px 72px;
+        animation: sway 6s ease-in-out infinite
+      }
+
+      .rv {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1);
+        transition-delay: var(--d, 0s)
+      }
+
+      .rv.in {
+        opacity: 1;
+        transform: none
+      }
+
+      .acc .open .a {
+        animation: up .35s ease both
+      }
+
+      #msg {
+        animation: pop .35s ease both
+      }
+
+      input.bad {
+        animation: shake .4s
+      }
+    }
+
+    /* ===== Fluid responsive layer ===== */
+    html {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%
+    }
+
+    body {
+      overflow-x: hidden
+    }
+
+    :root {
+      --px: max(clamp(20px, 6vw, 96px), calc((100% - 1248px)/2))
+    }
+
+    nav,
+    .wrap,
+    .sec,
+    .hero,
+    .testi,
+    .close,
+    footer {
+      padding-left: var(--px);
+      padding-right: var(--px)
+    }
+
+    .sec {
+      padding-top: clamp(56px, 7vw, 88px);
+      padding-bottom: clamp(56px, 7vw, 88px)
+    }
+
+    .hero {
+      padding-top: clamp(40px, 6vw, 80px);
+      padding-bottom: clamp(48px, 7vw, 88px);
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+      gap: clamp(32px, 5vw, 80px)
+    }
+
+    .hero2 {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 464px)
+    }
+
+    .hero .txt {
+      min-width: 0
+    }
+
+    .testi,
+    .close {
+      padding-top: clamp(44px, 6vw, 72px);
+      padding-bottom: clamp(44px, 6vw, 72px)
+    }
+
+    footer {
+      padding-top: clamp(40px, 5vw, 56px);
+      padding-bottom: clamp(40px, 5vw, 56px)
+    }
+
+    h1 {
+      font-size: clamp(40px, 5.6vw, 72px);
+      line-height: 1.1
+    }
+
+    h1 em {
+      font-size: clamp(36px, 4.8vw, 60px);
+      line-height: 1.2
+    }
+
+    h2 {
+      font-size: clamp(34px, 4.2vw, 52px);
+      line-height: 1.15
+    }
+
+    h3 {
+      font-size: clamp(22px, 2.4vw, 30px);
+      line-height: 1.3
+    }
+
+    .lead {
+      font-size: clamp(16px, 1.5vw, 18px);
+      line-height: 1.6
+    }
+
+    .cols h3 {
+      font-size: clamp(22px, 2.3vw, 28px)
+    }
+
+    .card h3 {
+      font-size: clamp(22px, 2.3vw, 28px) !important
+    }
+
+    .panel h3 {
+      font-size: clamp(26px, 3.2vw, 36px) !important;
+      line-height: 1.25 !important
+    }
+
+    .card .price {
+      font-size: clamp(26px, 3vw, 32px)
+    }
+
+    .testi p.serif {
+      font-size: clamp(22px, 2.6vw, 32px);
+      line-height: 1.3
+    }
+
+    .split {
+      grid-template-columns: minmax(0, 408px) minmax(0, 1fr);
+      gap: clamp(32px, 6vw, 112px)
+    }
+
+    .acc {
+      grid-template-columns: minmax(0, 400px) minmax(0, 1fr);
+      gap: clamp(32px, 5vw, 80px)
+    }
+
+    .acc button {
+      font-size: clamp(20px, 2.3vw, 28px);
+      line-height: 1.3
+    }
+
+    .contact {
+      grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 48px)
+    }
+
+    .panel {
+      padding: clamp(20px, 4vw, 40px)
+    }
+
+    .panel p,
+    .panel h3 {
+      overflow-wrap: anywhere
+    }
+
+    .fields {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr))
+    }
+
+    .portrait {
+      height: auto;
+      aspect-ratio: 528/520;
+      max-width: 528px
+    }
+
+    .ph {
+      border-radius: clamp(80px, 14vw, 144px) 16px clamp(40px, 7vw, 72px) 16px
+    }
+
+    .ph.flat {
+      height: auto;
+      aspect-ratio: 464/248;
+      border-radius: 16px
+    }
+
+    .rows h3[style] {
+      flex-basis: clamp(200px, 28%, 368px) !important
+    }
+
+    footer .top {
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: clamp(24px, 5vw, 64px)
+    }
+
+    .btn {
+      white-space: normal;
+      text-align: center
+    }
+
+    @media (min-width:1700px) {
+      html {
+        font-size: 17px
+      }
+    }
+
+    @media (max-width:1000px) {
+      .rows>div {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px
+      }
+
+      .rows h3,
+      .rows h3[style] {
+        flex: none !important
+      }
+    }
+
+    @media (max-width:900px) {
+
+      .hero,
+      .hero2,
+      .split,
+      .acc,
+      .contact {
+        grid-template-columns: minmax(0, 1fr)
+      }
+
+      .hero {
+        gap: 40px
+      }
+
+      .portrait {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .hero2 .ph.flat {
+        width: 100%
+      }
+
+      .cols.c3 {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .links {
+        gap: 24px
+      }
+
+      nav>.btn {
+        padding: 10px 14px
+      }
+    }
+
+    @media (max-width:720px) {
+      .cols.c3 {
+        grid-template-columns: 1fr
+      }
+
+      .links {
+        justify-content: space-between;
+        gap: 8px
+      }
+
+      .portrait {
+        aspect-ratio: 342/320
+      }
+
+      .ph.flat {
+        aspect-ratio: 342/180
+      }
+
+      .ph {
+        border-radius: clamp(64px, 26vw, 110px) 16px clamp(32px, 12vw, 48px) 16px
+      }
+
+      .ph .serif {
+        font-size: 22px;
+        line-height: 1.3
+      }
+    }
+
+    @media (max-width:380px) {
+      .links {
+        font-size: 14px
+      }
+
+      .logo {
+        font-size: 22px
+      }
+
+      .logo small {
+        display: none
+      }
+
+      .btn {
+        padding: 12px
+      }
+
+      .panel {
+        padding: 20px 16px
+      }
+
+      .card {
+        padding: 24px 20px
+      }
+    }
+
+    @media (max-width:340px) {
+      h1 {
+        font-size: 36px
+      }
+
+      h1 em {
+        font-size: 32px
+      }
+
+      h2 {
+        font-size: 30px
+      }
+
+      .links {
+        font-size: 13px
+      }
+    }
+
+    @media (max-height:520px) and (orientation:landscape) {
+      nav {
+        position: static
+      }
+    }
+
+    @media (pointer:coarse) {
+      .links a {
+        padding: 10px 0
+      }
+
+      .btn {
+        min-height: 48px
+      }
+
+      .acc button {
+        padding-top: 20px;
+        padding-bottom: 20px
+      }
+    }
+
+    .skip {
+      position: fixed;
+      left: 16px;
+      top: -80px;
+      z-index: 50;
+      background: var(--ink);
+      color: var(--surface);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: top .2s
+    }
+
+    .skip:focus {
+      top: calc(12px + env(safe-area-inset-top, 0px))
+    }
+
+    main:focus {
+      outline: none
+    }
+
+    select {
+      font: 400 16px/24px Inter, sans-serif;
+      padding: 12px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--bg);
+      color: var(--ink);
+      transition: border-color .2s, box-shadow .2s
+    }
+
+    select:hover {
+      border-color: var(--ink)
+    }
+
+    select:focus {
+      outline: none;
+      border-color: var(--clay);
+      box-shadow: 0 0 0 4px rgba(140, 81, 63, .16)
+    }
+
+    fieldset {
+      border: 0;
+      padding: 0;
+      margin: 0;
+      min-width: 0
+    }
+
+    legend {
+      font-weight: 600;
+      color: var(--ink);
+      padding: 0;
+      margin-bottom: 8px
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px
+    }
+
+    .chips legend {
+      width: 100%
+    }
+
+    .chips label {
+      flex-direction: row;
+      position: relative;
+      font-weight: 400
+    }
+
+    .chips input {
+      position: absolute;
+      opacity: 0;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      cursor: pointer
+    }
+
+    .chips span {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--ink);
+      background: var(--bg);
+      transition: all .2s
+    }
+
+    .chips label:hover span {
+      border-color: var(--ink)
+    }
+
+    .chips input:checked+span {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--surface)
+    }
+
+    .chips input:focus-visible+span {
+      outline: 2px solid var(--clay);
+      outline-offset: 3px
+    }
+
+    .copy {
+      all: unset;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--clay);
+      padding: 4px 0;
+      border-bottom: 1px solid transparent;
+      transition: border-color .2s
+    }
+
+    .copy:hover {
+      border-color: var(--clay)
+    }
+
+    .copy:focus-visible {
+      outline: 2px solid var(--clay);
+      outline-offset: 3px
+    }
+
+    #toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      transform: translate(-50%, 20px);
+      background: var(--ink);
+      color: var(--surface);
+      padding: 12px 20px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all .3s;
+      z-index: 40;
+      max-width: calc(100% - 32px);
+      text-align: center;
+      font-weight: 600
+    }
+
+    #toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0)
+    }
+
+    #tp {
+      position: fixed;
+      right: max(20px, calc((100% - 1248px)/2 - 12px));
+      bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font: 600 18px/1 Inter, sans-serif;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all .3s;
+      z-index: 15;
+      box-shadow: 0 8px 20px rgba(37, 60, 50, .12)
+    }
+
+    #tp.show {
+      opacity: 1;
+      transform: none;
+      pointer-events: auto
+    }
+
+    #tp:hover {
+      background: var(--ink);
+      color: var(--surface)
+    }
+
+    .sticky-cta {
+      display: none
+    }
+
+    @media (max-width:720px) {
+      #tp {
+        display: none
+      }
+
+      .sticky-cta {
+        display: flex;
+        position: fixed;
+        left: 16px;
+        right: 16px;
+        bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        z-index: 15;
+        transform: translateY(160%);
+        transition: transform .4s cubic-bezier(.2, .7, .2, 1);
+        box-shadow: 0 12px 28px rgba(37, 60, 50, .3);
+        pointer-events: none
+      }
+
+      .sticky-cta.show {
+        transform: none;
+        pointer-events: auto
+      }
+
+      #toast {
+        bottom: calc(88px + env(safe-area-inset-bottom, 0px))
+      }
+
+      footer {
+        padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px))
+      }
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      @keyframes shine {
+        to {
+          left: 130%
+        }
+      }
+
+      @keyframes draw {
+        to {
+          stroke-dashoffset: 0
+        }
+      }
+
+      @keyframes blob1 {
+
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1)
+        }
+
+        50% {
+          transform: translate(40px, 30px) scale(1.12)
+        }
+      }
+
+      @keyframes blob2 {
+
+        0%,
+        100% {
+          transform: translate(0, 0) scale(1)
+        }
+
+        50% {
+          transform: translate(-50px, -20px) scale(1.18)
+        }
+      }
+
+      @keyframes ring {
+        0% {
+          box-shadow: 0 0 0 0 rgba(140, 81, 63, .35)
+        }
+
+        100% {
+          box-shadow: 0 0 0 14px rgba(140, 81, 63, 0)
+        }
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden
+      }
+
+      .hero>* {
+        position: relative;
+        z-index: 1
+      }
+
+      .hero:before,
+      .hero:after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(50px);
+        opacity: .55;
+        pointer-events: none;
+        z-index: 0
+      }
+
+      .hero:before {
+        width: 340px;
+        height: 340px;
+        left: -80px;
+        top: -60px;
+        background: var(--sage2);
+        animation: blob1 14s ease-in-out infinite
+      }
+
+      .hero:after {
+        width: 300px;
+        height: 300px;
+        right: -60px;
+        bottom: -80px;
+        background: var(--blush);
+        animation: blob2 17s ease-in-out infinite
+      }
+
+      .btn {
+        position: relative;
+        overflow: hidden
+      }
+
+      .btn:not(.ghost):after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -60%;
+        width: 40%;
+        height: 100%;
+        background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .28), transparent);
+        transform: skewX(-20deg);
+        pointer-events: none
+      }
+
+      .btn:not(.ghost):hover:after {
+        animation: shine .8s ease
+      }
+
+      .sticky-cta.show {
+        animation: ring 2.4s 1s ease-out 3
+      }
+
+      .steps>div .mk i {
+        transform: scaleY(0);
+        transform-origin: top;
+        transition: transform .9s .35s cubic-bezier(.2, .7, .2, 1)
+      }
+
+      .steps>div.in .mk i {
+        transform: scaleY(1)
+      }
+
+      .steps>div .mk b {
+        transform: scale(.4);
+        opacity: 0;
+        transition: transform .6s cubic-bezier(.3, 1.6, .5, 1), opacity .4s, background .25s
+      }
+
+      .steps>div.in .mk b {
+        transform: scale(1);
+        opacity: 1
+      }
+
+      .testi path {
+        stroke-dasharray: 260;
+        stroke-dashoffset: 260
+      }
+
+      .testi.in path {
+        animation: draw 2.2s .3s ease forwards
+      }
+
+      .rows>div,
+      .cols>div {
+        border-top-color: transparent;
+        background: linear-gradient(var(--line), var(--line)) top left/0 1px no-repeat;
+        transition: background-size 1s .15s cubic-bezier(.2, .7, .2, 1), padding .3s, border-color .25s
+      }
+
+      .rows>div.in,
+      .cols>div.in {
+        background-size: 100% 1px
+      }
+
+      .portrait .ph {
+        transform: translateY(var(--py, 0px))
+      }
+
+      .logo svg path {
+        stroke-dasharray: 120;
+        stroke-dashoffset: 120;
+        animation: draw 1.4s .2s ease forwards
+      }
+
+      .close h2,
+      .intro h2 {
+        background: linear-gradient(90deg, var(--ink), var(--clay), var(--ink)) 0 0/200% 100%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: flow 9s linear infinite
+      }
+
+      @keyframes flow {
+        to {
+          background-position: 200% 0
+        }
+      }
+    }
+
+    @media print {
+
+      nav,
+      #bar {
+        display: none
+      }
+
+      .rv {
+        opacity: 1 !important;
+        transform: none !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav aria-label="Main">
+    <a href="#home" class="logo" aria-label="Stillroom Therapy home"><svg width="27" height="27" viewBox="0 0 27 27"
+        fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M5 24V12a8.5 8.5 0 0 1 17 0v12M9.5 24V13a4 4 0 0 1 8 0v11M3 24h21" />
+      </svg>Stillroom <small>THERAPY</small></a>
+    <div class="links"><a href="#home" data-p="home">Home</a><a href="#about" data-p="about">About</a><a
+        href="#services" data-p="services">Services</a><a href="#contact" data-p="contact">Contact</a></div>
+    <a class="btn" href="#contact">Book Free Consultation <span aria-hidden="true">→</span></a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <!-- HOME -->
+    <section class="page" id="home">
+      <div class="hero">
+        <div class="txt">
+          <p class="eyebrow">Private psychotherapy for adults</p>
+          <h1>I help you make <em>room for what’s hard.</em></h1>
+          <p class="lead">I work with adults who feel stuck in worry, stretched too thin, or unsure what comes next. You
+            don’t need to have the right words to start.</p>
+          <div class="cta"><a class="btn" href="#contact">Book a Free Consultation <span
+                aria-hidden="true">→</span></a><a class="btn ghost" href="#services">View Services <span
+                aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="portrait">
+          <div class="ph"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor"
+              stroke-width="1.5" aria-hidden="true">
+              <rect x="4" y="6" width="24" height="20" rx="3" />
+              <circle cx="12" cy="13" r="2.5" />
+              <path d="M4 23l7-6 6 5 4-3 7 6" />
+            </svg>
+            <p class="serif">Therapist portrait</p>
+            <p>Add a real photo in natural light</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec sage split">
+        <div class="intro">
+          <h2>How I can help</h2>
+          <p class="lead">Here are some of the things we can talk about together.</p>
+        </div>
+        <div class="rows lead">
+          <div>
+            <h3>Anxiety</h3>
+            <p>When worry makes it hard to slow down.</p>
+          </div>
+          <div>
+            <h3>Stress &amp; burnout</h3>
+            <p>When keeping up is costing you too much.</p>
+          </div>
+          <div>
+            <h3>Relationships</h3>
+            <p>When patterns or boundaries feel hard to navigate.</p>
+          </div>
+          <div>
+            <h3>Life transitions</h3>
+            <p>When change leaves you unsure of what comes next.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec split">
+        <div class="intro">
+          <h2>What to expect</h2>
+          <p class="lead">We’ll go one step at a time, at a pace that feels right to you.</p>
+        </div>
+        <div class="steps lead">
+          <div>
+            <div class="mk"><b class="a">1</b><i></i></div>
+            <div class="d">
+              <h3>Free consultation</h3>
+              <p>A relaxed 15-minute call to ask questions and see if we might be a good fit.</p>
+            </div>
+          </div>
+          <div>
+            <div class="mk"><b>2</b><i></i></div>
+            <div class="d">
+              <h3>First session</h3>
+              <p>We’ll talk about what brings you here and what you’d like to focus on.</p>
+            </div>
+          </div>
+          <div>
+            <div class="mk"><b>3</b></div>
+            <div class="d">
+              <h3>Ongoing support</h3>
+              <p>We’ll check in as we go and make space for what changes along the way.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi blush">
+        <svg width="128" height="88" viewBox="0 0 128 88" fill="none" stroke="var(--clay)" stroke-width="1.4"
+          stroke-linecap="round" aria-hidden="true">
+          <path
+            d="M30 72C52 56 72 40 100 18M62 46c-2-10 2-18 12-22M62 46c10 0 16 4 18 12M80 32c-1-8 3-14 11-16M46 58c-8-2-12-8-12-16" />
+        </svg>
+        <div>
+          <p class="eyebrow">Testimonial placeholder</p>
+          <p class="serif">[Add a short, approved testimonial here.]</p>
+        </div>
+      </div>
+      <div class="close sage">
+        <h2>You don’t have to figure it out alone.</h2>
+        <p class="lead">Let’s start with a free 15-minute conversation.</p><a class="btn" href="#contact">Book a Free
+          Consultation <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page" id="about">
+      <div class="hero">
+        <div class="txt">
+          <h1>Hi, I’m <em>Sunania
+.</em></h1>
+          <p class="lead">I’m a psychotherapist. I offer a space to slow down, be heard, and make sense of what you’re
+            carrying.</p>
+          <div class="cta"><a class="btn" href="#contact">Book a Free Consultation <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="ph">
+            <p class="serif">Therapist portrait</p>
+            <p>Add a real photo in natural light</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec sage" style="display:flex;flex-direction:column;gap:48px">
+        <div class="split">
+          <h2>Therapy at your pace.</h2>
+          <div class="lead" style="display:flex;flex-direction:column;gap:16px">
+            <p>I won’t ask you to have it all figured out. We’ll start with where you are and go from there.</p>
+            <p>Together, we can notice patterns, find language for what you’re feeling, and try new ways of responding.
+            </p>
+          </div>
+        </div>
+        <div class="rows lead">
+          <div>
+            <h3 style="flex-basis:368px">A pace you can trust</h3>
+            <p>You can pause, ask questions, or tell me when something isn’t working.</p>
+          </div>
+          <div>
+            <h3 style="flex-basis:368px">Time to make sense of things</h3>
+            <p>We’ll get curious about what’s happening without rushing to fix it.</p>
+          </div>
+          <div>
+            <h3 style="flex-basis:368px">Care that fits you</h3>
+            <p>Your background, identity, and lived experience matter in how we work together.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec split">
+        <h2>Qualifications &amp; credentials</h2>
+        <div class="rows lead">
+          <div>
+            <p>[Qualification · Institution]</p>
+          </div>
+          <div>
+            <p>[Credentials and registration]</p>
+          </div>
+          <div>
+            <p>[Licensing body and jurisdiction]</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec sage">
+        <h2 style="margin-bottom:32px">Where we can meet</h2>
+        <div class="cols c2 lead">
+          <div>
+            <h3>Online</h3>
+            <p>Meet remotely, from a space where you feel comfortable.</p>
+          </div>
+          <div>
+            <h3>In person</h3>
+            <p>Meet face to face at [Practice location].</p>
+          </div>
+        </div>
+      </div>
+      <div class="close">
+        <h2>Let’s see if we’re a good fit.</h2>
+        <p class="lead">Let’s start with a free 15-minute conversation.</p><a class="btn" href="#contact">Book a Free
+          Consultation <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="page" id="services">
+      <div class="hero hero2">
+        <div class="txt">
+          <h1>Support for what <em>feels hard right now.</em></h1>
+          <p class="lead">I offer individual therapy for adults navigating anxiety, stress, relationships, and change.
+          </p>
+        </div>
+        <div class="ph flat">
+          <p class="serif">Therapist portrait</p>
+          <p>Add a real photo in natural light</p>
+        </div>
+      </div>
+      <div class="sec sage">
+        <h2>Two ways to begin</h2>
+        <p class="lead" style="margin-top:8px">If you’re not sure what you need, we can talk it through first.</p>
+        <div class="cards">
+          <div class="card">
+            <div>
+              <h3 style="font-size:28px;line-height:36px">Free Consultation</h3>
+              <p>15 min · Online</p>
+            </div>
+            <hr>
+            <p class="price">Free</p>
+            <p>A no-pressure chat to see if we’re a good fit.</p><a class="btn" href="#contact">Book Free Consultation
+              <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="card">
+            <div>
+              <h3 style="font-size:28px;line-height:36px">Psychotherapy Session</h3>
+              <p>50 min · Online or in person</p>
+            </div>
+            <hr>
+            <p class="price">[₹____]</p>
+            <p>Time to talk through what’s been weighing on you, at your pace.</p><a class="btn" href="#contact">Book a
+              Session <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="sec acc">
+        <h2>Before we begin</h2>
+        <div id="faq">
+          <div class="open"><button aria-expanded="true">What happens in the first session?<span>−</span></button>
+            <p class="a">We’ll talk about what brings you here and what you’d like to focus on. You don’t need to have
+              everything figured out.</p>
+          </div>
+          <div><button aria-expanded="false">Is therapy confidential?<span>+</span></button>
+            <p class="a">We’ll talk through confidentiality and its limits before we begin. You won’t need to share
+              sensitive details when booking.</p>
+          </div>
+          <div><button aria-expanded="false">What is the cancellation policy?<span>+</span></button>
+            <p class="a">[Add the cancellation notice period, rescheduling terms, and any cancellation fee.]</p>
+          </div>
+        </div>
+      </div>
+      <div class="close sage">
+        <h2>Not sure where to start?</h2>
+        <p class="lead">Let’s talk it through in a free 15-minute consultation.</p><a class="btn" href="#contact">Book a
+          Free Consultation <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page" id="contact">
+      <div class="sec" style="padding-bottom:40px">
+        <h1>Let’s talk.</h1>
+        <p class="lead" style="margin-top:16px;max-width:760px">We can start with a free 15-minute call. Bring your
+          questions, or just say hello.</p>
+      </div>
+      <div class="sec" style="padding-top:24px">
+        <div class="contact">
+          <form class="panel" id="f" novalidate>
+            <div>
+              <h3 style="font-size:36px;line-height:48px">Request a free consultation</h3>
+              <p class="lead">Leave your name and email and I’ll be in touch to find a time.</p>
+            </div>
+            <div class="fields"><label>Name<input id="n" placeholder="Your name"
+                  autocomplete="name"></label><label>Email<input id="e" type="email" placeholder="you@example.com"
+                  autocomplete="email"></label><label>Phone<input id="p" type="tel" inputmode="tel" required
+                  placeholder="+91 98765 43210" autocomplete="tel"></label></div>
+            <fieldset class="chips">
+              <legend>How would you like to meet?</legend><label><input type="radio" name="fmt" value="Online"
+                  checked><span>Online</span></label><label><input type="radio" name="fmt" value="In person"><span>In
+                  person</span></label><label><input type="radio" name="fmt" value="No preference"><span>No
+                  preference</span></label>
+            </fieldset>
+            <label>Best time for a call<select id="t">
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Any time</option>
+              </select></label>
+            <div><button class="btn" type="submit">Request Consultation <span aria-hidden="true">→</span></button></div>
+            <p id="msg" role="status" class="ok" style="display:none"></p>
+            <p>Please don’t include personal health details in this form.</p>
+          </form>
+          <div class="panel" style="gap:16px;background:var(--sage)">
+            <h3 style="font-size:32px;line-height:40px">Prefer email?</h3>
+            <p class="lead"><a href="mailto:shaurya432211@gmail.com"
+                style="text-decoration:underline">shaurya432211@gmail.com</a></p>
+            <hr style="width:100%;border:0;border-top:1px solid var(--line);margin:8px 0">
+            <p style="font-weight:600;color:var(--ink)">If you need urgent help</p>
+            <p>This form and email aren’t monitored for urgent needs. If you’re in crisis, please contact your local
+              emergency number or a crisis line.</p>
+          </div>
+        </div>
+      </div>
+      <div class="sec sage">
+        <h2 style="margin-bottom:32px">What happens next?</h2>
+        <div class="cols c3 lead">
+          <div>
+            <h3>I’ll reply</h3>
+            <p>We’ll find a time that works for both of us.</p>
+          </div>
+          <div>
+            <h3>We’ll talk</h3>
+            <p>You can ask questions and share as much or as little as you like.</p>
+          </div>
+          <div>
+            <h3>You decide</h3>
+            <p>If it feels like a fit, we can schedule a first session.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="top">
+      <div>
+        <div class="logo"><svg width="27" height="27" viewBox="0 0 27 27" fill="none" stroke="currentColor"
+            stroke-width="1.6" aria-hidden="true">
+            <path d="M5 24V12a8.5 8.5 0 0 1 17 0v12M9.5 24V13a4 4 0 0 1 8 0v11M3 24h21" />
+          </svg>Stillroom</div>
+        <p>Private psychotherapy for adults.</p>
+      </div>
+      <div><b>Explore</b>
+        <p><a href="#home">Home</a> · <a href="#about">About</a> · <a href="#services">Services</a> · <a
+            href="#contact">Contact</a></p>
+      </div>
+      <div><b>Get in touch</b>
+        <p><a href="mailto:shaurya432211@gmail.com">shaurya432211@gmail.com</a></p>
+        <p>Instagram ↗ · LinkedIn ↗</p>
+      </div>
+    </div>
+    <hr>
+    <div class="bot">
+      <p>For your privacy, please don’t share sensitive information by email.</p>
+      <p style="font-size:14px">© Stillroom Therapy</p>
+    </div>
+  </footer>
+  <a class="sticky-cta btn" id="cta" href="#contact">Book Free Consultation <span aria-hidden="true">→</span></a>
+  <button id="tp" type="button" aria-label="Back to top">↑</button>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      var pages = ['home', 'about', 'services', 'contact'], first = true;
+      function route() {
+        var h = (location.hash || '').replace('#', '');
+        if (pages.indexOf(h) < 0) h = 'home';
+        pages.forEach(function (p) { document.getElementById(p).classList.toggle('on', p === h) });
+        document.querySelectorAll('.links a').forEach(function (a) { a.classList.toggle('on', a.dataset.p === h) });
+        var t = { home: 'Stillroom Therapy', about: 'About · Stillroom', services: 'Services · Stillroom', contact: 'Contact · Stillroom' };
+        document.title = t[h]; window.scrollTo(0, 0); document.querySelectorAll('.links a').forEach(function (a) { a.setAttribute('aria-current', a.dataset.p === h ? 'page' : 'false') }); if (!first) { document.getElementById('main').focus({ preventScroll: true }) } first = false;
+      }
+      window.addEventListener('hashchange', route); route();
+      document.querySelectorAll('#faq button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var item = b.parentNode, open = !item.classList.contains('open');
+          item.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
+          b.lastChild.textContent = open ? '−' : '+';
+        });
+      });
+      document.getElementById('f').addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var n = document.getElementById('n').value.trim(), e = document.getElementById('e').value.trim(), pe = document.getElementById('p'), ph = pe.value.trim(), m = document.getElementById('msg');
+        m.style.display = 'block';
+        var pbad = ph.replace(/\D/g, '').length < 7; if (pbad) pe.classList.add('bad'); if (!n || !/^\S+@\S+\.\S+$/.test(e) || pbad) { var bad = !n ? 'n' : (!/^\S+@\S+\.\S+$/.test(e) ? 'e' : 'p'); if (!n) document.getElementById('n').classList.add('bad'); if (!/^\S+@\S+\.\S+$/.test(e)) document.getElementById('e').classList.add('bad'); document.getElementById(bad).focus(); m.textContent = 'Please check the highlighted fields.'; return }
+        var href = 'mailto:shaurya432211@gmail.com?subject=' + encodeURIComponent('Free consultation request') + '&body=' + encodeURIComponent('Name: ' + n + '\nEmail: ' + e + '\nPhone: ' + (ph || 'Not provided') + '\nFormat: ' + document.querySelector('input[name=fmt]:checked').value + '\nBest time: ' + document.getElementById('t').value + '\n\nI’d like to book a free 15-minute consultation.'); var a = document.createElement('a'); a.href = href; a.textContent = 'Open your email app to send it'; a.style.textDecoration = 'underline'; m.textContent = 'Thanks, ' + n + '. Your request is ready. '; m.appendChild(a); a.click();
+      });
+      var nav = document.querySelector('nav'), bar = document.createElement('div'); bar.id = 'bar'; document.body.appendChild(bar);
+      var tick = false; function onScroll() { if (tick) return; tick = true; requestAnimationFrame(function () { var h = document.documentElement, max = h.scrollHeight - h.clientHeight; bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')'; nav.classList.toggle('sc', window.scrollY > 8); tick = false }) }
+      window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll); onScroll();
+      if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target) } }) }, { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+        document.querySelectorAll('.page > :not(.hero),.card,.rows>div,.cols>div,.steps>div').forEach(function (el, i) { el.classList.add('rv'); el.style.setProperty('--d', ((i % 4) * 0.07) + 's'); io.observe(el) });
+      }
+      var cta = document.getElementById('cta'), tp = document.getElementById('tp'), toast = document.getElementById('toast'), tt;
+      function chrome() { var y = window.scrollY; cta.classList.toggle('show', y > 420 && location.hash !== '#contact'); tp.classList.toggle('show', y > 700) }
+      window.addEventListener('scroll', chrome, { passive: true }); window.addEventListener('hashchange', chrome); chrome();
+      tp.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }) });
+      function say(s) { toast.textContent = s; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove('show') }, 2600) }
+      document.querySelectorAll('.copy').forEach(function (b) { b.addEventListener('click', function () { var v = b.dataset.copy; (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(function () { say('Email address copied') }, function () { say('Couldn’t copy automatically. Please select the address.') }) }) });
+      if (matchMedia('(hover:hover) and (pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.card').forEach(function (c) {
+          c.addEventListener('mousemove', function (ev) { var r = c.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5; c.style.transition = 'transform .12s ease-out'; c.style.transform = 'perspective(900px) rotateX(' + (-y * 6) + 'deg) rotateY(' + (x * 7) + 'deg) translateY(-4px)' });
+          c.addEventListener('mouseleave', function () { c.style.transition = ''; c.style.transform = '' });
+        });
+        document.querySelectorAll('.btn:not(.sticky-cta)').forEach(function (b) {
+          b.addEventListener('mousemove', function (ev) { var r = b.getBoundingClientRect(), x = ev.clientX - r.left - r.width / 2, y = ev.clientY - r.top - r.height / 2; b.style.transition = 'transform .15s ease-out'; b.style.transform = 'translate(' + (x * .14) + 'px,' + (y * .28 - 2) + 'px)' });
+          b.addEventListener('mouseleave', function () { b.style.transition = ''; b.style.transform = '' });
+        });
+        var ps = document.querySelectorAll('.portrait'), pt = false;
+        window.addEventListener('scroll', function () { if (pt) return; pt = true; requestAnimationFrame(function () { ps.forEach(function (p) { p.style.setProperty('--py', Math.min(40, window.scrollY * .06) + 'px') }); pt = false }) }, { passive: true });
+      }
+      ['n', 'e', 'p'].forEach(function (id) { document.getElementById(id).addEventListener('input', function () { this.classList.remove('bad') }) });
+    })();
+  </script>
+</body>
+
+</html>
